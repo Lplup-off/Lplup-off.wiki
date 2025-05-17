@@ -10,7 +10,7 @@
 Канал Sapient'a https://youtube.com/@akasapient?si=lj8TTI289N7lyfp_
 
 
-Системные требования:
+Системные требования:                                                                                                                                      
 Minecraft 1.7.10
 Forge 10.13.4.1614
 Java 8
